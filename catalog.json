@@ -2519,7 +2519,7 @@
     "model": "BT230L",
     "cat": "trimmer",
     "tagline": "Big M straight-shaft trimmer · 22.5 cc",
-    "info": "https://maruyama-us.com/product/bt230l/",
+    "info": "https://maruyama-us.com/product-bt230l/",
     "photo": "catalog/maruyama-bt230l.webp",
     "manufacturerName": "BT230L",
     "best": true
@@ -2530,7 +2530,7 @@
     "model": "B270L-Turbo",
     "cat": "trimmer",
     "tagline": "Gas string trimmer · 25.4 cc",
-    "info": "https://maruyama-us.com/product/b270l-turbo/",
+    "info": "https://maruyama-us.com/product-b270l-turbo/",
     "photo": "catalog/maruyama-b270l-turbo.webp",
     "manufacturerName": "B270L-Turbo",
     "best": true
@@ -2541,7 +2541,7 @@
     "model": "B300L-Turbo",
     "cat": "trimmer",
     "tagline": "Gas string trimmer · 30.1 cc",
-    "info": "https://maruyama-us.com/product/b300l-turbo/",
+    "info": "https://maruyama-us.com/product-b300l-turbo/",
     "photo": "catalog/maruyama-b300l-turbo.webp",
     "manufacturerName": "B300L-Turbo",
     "best": true
@@ -2552,7 +2552,7 @@
     "model": "B420",
     "cat": "trimmer",
     "tagline": "Bike-handle brush cutter · 41.5 cc",
-    "info": "https://maruyama-us.com/product/b420/",
+    "info": "https://maruyama-us.com/product-b420/",
     "photo": "catalog/maruyama-b420.webp",
     "manufacturerName": "B420",
     "best": true
@@ -2563,7 +2563,7 @@
     "model": "B420L",
     "cat": "trimmer",
     "tagline": "Loop-handle brush cutter · 41.5 cc",
-    "info": "https://maruyama-us.com/product/b420l/",
+    "info": "https://maruyama-us.com/product-b420l/",
     "photo": "catalog/maruyama-b420l.webp",
     "manufacturerName": "B420L",
     "best": true
@@ -2574,7 +2574,7 @@
     "model": "TPP300",
     "cat": "polesaw",
     "tagline": "Telescopic pole pruner · 30.1 cc",
-    "info": "https://maruyama-us.com/product/tpp300/",
+    "info": "https://maruyama-us.com/product-tpp300/",
     "photo": "catalog/maruyama-tpp300.webp",
     "manufacturerName": "TPP300",
     "best": true
@@ -2585,7 +2585,7 @@
     "model": "EH230DSL",
     "cat": "hedge",
     "tagline": "Pole hedge trimmer · 22.5 cc · 24\" blade",
-    "info": "https://maruyama-us.com/product/eh230dsl/",
+    "info": "https://maruyama-us.com/product-eh230dsl/",
     "photo": "catalog/maruyama-eh230dsl.webp",
     "manufacturerName": "EH230DSL"
   },
@@ -2595,7 +2595,7 @@
     "model": "H23DF",
     "cat": "hedge",
     "tagline": "Hedge trimmer · 22.5 cc · 24\" blade",
-    "info": "https://maruyama-us.com/product/h23df/",
+    "info": "https://maruyama-us.com/product-h23df/",
     "photo": "catalog/maruyama-h23df.webp",
     "manufacturerName": "H23DF"
   },
@@ -2605,7 +2605,7 @@
     "model": "H23DFR",
     "cat": "hedge",
     "tagline": "Rotating-handle hedge trimmer · 22.5 cc",
-    "info": "https://maruyama-us.com/product/h23dfr/",
+    "info": "https://maruyama-us.com/product-h23dfr/",
     "photo": "catalog/maruyama-h23dfr.webp",
     "manufacturerName": "H23DFR",
     "best": true
@@ -2616,7 +2616,7 @@
     "model": "BL32",
     "cat": "blower",
     "tagline": "Handheld blower · 30.1 cc · 450 cfm · 180 mph",
-    "info": "https://maruyama-us.com/product/bl32/",
+    "info": "https://maruyama-us.com/product-bl32/",
     "photo": "catalog/maruyama-bl32.webp",
     "manufacturerName": "BL32",
     "best": true
@@ -2627,7 +2627,7 @@
     "model": "BL9000-GT",
     "cat": "blower",
     "tagline": "Backpack blower · 79.2 cc · 1,068 cfm · 185 mph",
-    "info": "https://maruyama-us.com/product/bl9000-gt/",
+    "info": "https://maruyama-us.com/product-bl9000-gt/",
     "photo": "catalog/maruyama-bl9000-gt.webp",
     "manufacturerName": "BL9000-GT",
     "best": true
@@ -2638,7 +2638,7 @@
     "model": "MG10",
     "cat": "other",
     "tagline": "Manual granular spreader · 3 gal",
-    "info": "https://maruyama-us.com/product/mg10/",
+    "info": "https://maruyama-us.com/product-mg10/",
     "photo": "catalog/maruyama-mg10.webp",
     "manufacturerName": "MG10"
   },
@@ -2648,12 +2648,12 @@
     "model": "MS40Li",
     "cat": "sprayer",
     "tagline": "Battery backpack sprayer · 3.9 gal",
-    "info": "https://maruyama-us.com/product/ms40li/",
+    "info": "https://maruyama-us.com/product-ms40li/",
     "photo": "catalog/maruyama-ms40li.webp",
     "manufacturerName": "MS40Li",
     "powerAudit": {
       "checkedOn": "2026-10-03",
-      "source": "https://maruyama-us.com/product/ms40li/",
+      "source": "https://maruyama-us.com/product-ms40li/",
       "note": "Manufacturer does not publish a kW consumption figure on this product page."
     },
     "best": true
@@ -2664,7 +2664,7 @@
     "model": "M300QC",
     "cat": "multi",
     "tagline": "Quick-connect multi-cutter · 30.1 cc",
-    "info": "https://maruyama-us.com/product/m300qc/",
+    "info": "https://maruyama-us.com/product-m300qc/",
     "photo": "catalog/maruyama-m300qc.webp",
     "manufacturerName": "M300QC",
     "best": true
@@ -2675,7 +2675,7 @@
     "model": "M420BK-QC",
     "cat": "multi",
     "tagline": "Backpack quick-connect multi-cutter · 41.5 cc",
-    "info": "https://maruyama-us.com/product/m420bk-qc/",
+    "info": "https://maruyama-us.com/product-m420bk-qc/",
     "photo": "catalog/maruyama-m420bk-qc.webp",
     "manufacturerName": "M420BK-QC",
     "best": true
@@ -2686,7 +2686,7 @@
     "model": "MM300",
     "cat": "sprayer",
     "tagline": "Backpack mist blower · 30.1 cc · 3.9 gal",
-    "info": "https://maruyama-us.com/product/mm300/",
+    "info": "https://maruyama-us.com/product-mm300/",
     "photo": "catalog/maruyama-mm300.webp",
     "manufacturerName": "MM300",
     "best": true
@@ -2697,7 +2697,7 @@
     "model": "MSD41-50T",
     "cat": "sprayer",
     "tagline": "Skid sprayer · Honda GX160 · 50 gal",
-    "info": "https://maruyama-us.com/product/msd41-50t/",
+    "info": "https://maruyama-us.com/product-msd41-50t/",
     "photo": "catalog/maruyama-msd41-50t.webp",
     "manufacturerName": "MSD41-50T",
     "best": true
@@ -4920,7 +4920,7 @@
     "model": "MHM480",
     "cat": "mower",
     "tagline": "Commercial gas hover mower · 79.2 cc · 19\" cut",
-    "info": "https://maruyama-us.com/product/mhm480/",
+    "info": "https://maruyama-us.com/product-mhm480/",
     "photo": "catalog/maruyama-mhm480.webp",
     "manufacturerName": "MHM480"
   },
@@ -4930,7 +4930,7 @@
     "model": "MCV31R-14",
     "cat": "chainsaw",
     "tagline": "Gas chainsaw · 30.1 cc",
-    "info": "https://maruyama-us.com/product/mcv31r-14/",
+    "info": "https://maruyama-us.com/product-mcv31r-14/",
     "photo": "catalog/maruyama-mcv31r-14.webp",
     "manufacturerName": "MCV31R-14"
   },
@@ -4940,7 +4940,7 @@
     "model": "MCV31T-14",
     "cat": "chainsaw",
     "tagline": "Gas chainsaw · 30.1 cc",
-    "info": "https://maruyama-us.com/product/mcv31t-14/",
+    "info": "https://maruyama-us.com/product-mcv31t-14/",
     "photo": "catalog/maruyama-mcv31t-14.webp",
     "manufacturerName": "MCV31T-14"
   },
@@ -4950,7 +4950,7 @@
     "model": "E270",
     "cat": "edger",
     "tagline": "Gas edger · 25.4 cc",
-    "info": "https://maruyama-us.com/product/e270/",
+    "info": "https://maruyama-us.com/product-e270/",
     "photo": "catalog/maruyama-e270.webp",
     "manufacturerName": "E270"
   },
@@ -4960,7 +4960,7 @@
     "model": "E300S",
     "cat": "edger",
     "tagline": "Gas edger · 30.1 cc",
-    "info": "https://maruyama-us.com/product/e300s/",
+    "info": "https://maruyama-us.com/product-e300s/",
     "photo": "catalog/maruyama-e300s.webp",
     "manufacturerName": "E300S"
   },
@@ -4970,7 +4970,7 @@
     "model": "BL70-HA",
     "cat": "blower",
     "tagline": "Gas blower · 60.9 cc · 885 cfm · 180 mph",
-    "info": "https://maruyama-us.com/product/bl70-ha/",
+    "info": "https://maruyama-us.com/product-bl70-ha/",
     "photo": "catalog/maruyama-bl70-ha.webp",
     "manufacturerName": "BL70-HA"
   },
@@ -4980,7 +4980,7 @@
     "model": "EH270D-S",
     "cat": "hedge",
     "tagline": "Gas hedge trimmer · 25.4 cc · 20\" blade",
-    "info": "https://maruyama-us.com/product/eh270d-s/",
+    "info": "https://maruyama-us.com/product-eh270d-s/",
     "photo": "catalog/maruyama-eh270d-s.webp",
     "manufacturerName": "EH270D-S"
   },
@@ -4990,7 +4990,7 @@
     "model": "H23F",
     "cat": "hedge",
     "tagline": "Gas hedge trimmer · 22.5 cc · 30\" blade",
-    "info": "https://maruyama-us.com/product/h23f/",
+    "info": "https://maruyama-us.com/product-h23f/",
     "photo": "catalog/maruyama-h23f.webp",
     "manufacturerName": "H23F"
   },
@@ -5000,7 +5000,7 @@
     "model": "H23FL",
     "cat": "hedge",
     "tagline": "Gas hedge trimmer · 22.5 cc · 40\" blade",
-    "info": "https://maruyama-us.com/product/h23fl/",
+    "info": "https://maruyama-us.com/product-h23fl/",
     "photo": "catalog/maruyama-h23fl.webp",
     "manufacturerName": "H23FL"
   },
@@ -5010,7 +5010,7 @@
     "model": "EH230D-L",
     "cat": "hedge",
     "tagline": "Gas hedge trimmer · 22.5 cc · 20\" blade",
-    "info": "https://maruyama-us.com/product/eh230d-l/",
+    "info": "https://maruyama-us.com/product-eh230d-l/",
     "photo": "catalog/maruyama-eh230d-l.webp",
     "manufacturerName": "EH230D-L"
   },
@@ -5020,7 +5020,7 @@
     "model": "PS300",
     "cat": "polesaw",
     "tagline": "Gas pole pruner · 30.1 cc · 10\" blade",
-    "info": "https://maruyama-us.com/product/ps300/",
+    "info": "https://maruyama-us.com/product-ps300/",
     "photo": "catalog/maruyama-ps300.webp",
     "manufacturerName": "PS300"
   },
@@ -5030,7 +5030,7 @@
     "model": "TPP270",
     "cat": "polesaw",
     "tagline": "Gas pole pruner · 25.4 cc · 10\" blade",
-    "info": "https://maruyama-us.com/product/tpp270/",
+    "info": "https://maruyama-us.com/product-tpp270/",
     "photo": "catalog/maruyama-tpp270.webp",
     "manufacturerName": "TPP270"
   },
@@ -5040,7 +5040,7 @@
     "model": "BM240",
     "cat": "multi",
     "tagline": "Gas multi-tool powerhead · 22.5 cc",
-    "info": "https://maruyama-us.com/product/bm240/",
+    "info": "https://maruyama-us.com/product-bm240/",
     "photo": "catalog/maruyama-bm240.webp",
     "manufacturerName": "BM240"
   },
@@ -5050,7 +5050,7 @@
     "model": "M270QC",
     "cat": "multi",
     "tagline": "Gas multi-tool powerhead · 25.4 cc · straight shaft",
-    "info": "https://maruyama-us.com/product/m270qc/",
+    "info": "https://maruyama-us.com/product-m270qc/",
     "photo": "catalog/maruyama-m270qc.webp",
     "manufacturerName": "M270QC"
   },
@@ -5060,7 +5060,7 @@
     "model": "MS75E",
     "cat": "sprayer",
     "tagline": "Gas barrel-top sprayer · 30.1 cc · 356 psi · 1.9 gpm",
-    "info": "https://maruyama-us.com/product/ms75e/",
+    "info": "https://maruyama-us.com/product-ms75e/",
     "photo": "catalog/maruyama-ms75e.webp",
     "manufacturerName": "MS75E"
   },
@@ -5070,7 +5070,7 @@
     "model": "MD300",
     "cat": "sprayer",
     "tagline": "Gas duster/granular blower · 30.1 cc · 3.43 gal hopper",
-    "info": "https://maruyama-us.com/product/md300/",
+    "info": "https://maruyama-us.com/product-md300/",
     "photo": "catalog/maruyama-md300.webp",
     "manufacturerName": "MD300"
   },
@@ -5080,7 +5080,7 @@
     "model": "MSD41-100T",
     "cat": "sprayer",
     "tagline": "Gas sprayer · 570 psi · 100 gal",
-    "info": "https://maruyama-us.com/product/msd41-100t/",
+    "info": "https://maruyama-us.com/product-msd41-100t/",
     "photo": "catalog/maruyama-msd41-100t.webp",
     "manufacturerName": "MSD41-100T"
   },
@@ -5090,7 +5090,7 @@
     "model": "MSD41-100",
     "cat": "sprayer",
     "tagline": "Gas sprayer · 570 psi · 100 gal",
-    "info": "https://maruyama-us.com/product/msd41-100/",
+    "info": "https://maruyama-us.com/product-msd41-100/",
     "photo": "catalog/maruyama-msd41-100.webp",
     "manufacturerName": "MSD41-100"
   },
@@ -5100,7 +5100,7 @@
     "model": "MSD41-200",
     "cat": "sprayer",
     "tagline": "Gas sprayer · 570 psi · 200 gal",
-    "info": "https://maruyama-us.com/product/msd41-200/",
+    "info": "https://maruyama-us.com/product-msd41-200/",
     "photo": "catalog/maruyama-msd41-200.webp",
     "manufacturerName": "MSD41-200"
   },
@@ -5110,7 +5110,7 @@
     "model": "MSD41TEC-H",
     "cat": "sprayer",
     "tagline": "Gas sprayer pump · Honda GX160 · 570 psi · 8 gpm",
-    "info": "https://maruyama-us.com/product/msd41tec-h/",
+    "info": "https://maruyama-us.com/product-msd41tec-h/",
     "photo": "catalog/maruyama-msd41tec-h.webp",
     "manufacturerName": "MSD41TEC-H"
   },
@@ -5120,7 +5120,7 @@
     "model": "MM91-V",
     "cat": "sprayer",
     "tagline": "Gas sprayer · 79.2 cc · 3.43 gal",
-    "info": "https://maruyama-us.com/product/mm91-v/",
+    "info": "https://maruyama-us.com/product-mm91-v/",
     "photo": "catalog/maruyama-mm91-v.webp",
     "manufacturerName": "MM91-V"
   },
@@ -5130,7 +5130,7 @@
     "model": "MS75",
     "cat": "sprayer",
     "tagline": "Gas sprayer · 30.1 cc · 6.6 gal",
-    "info": "https://maruyama-us.com/product/ms75/",
+    "info": "https://maruyama-us.com/product-ms75/",
     "photo": "catalog/maruyama-ms75.webp",
     "manufacturerName": "MS75",
     "best": true
@@ -5141,7 +5141,7 @@
     "model": "MS75E-25SS",
     "cat": "sprayer",
     "tagline": "Gas sprayer · 30.1 cc · 25 gal",
-    "info": "https://maruyama-us.com/product/ms75e-25ss/",
+    "info": "https://maruyama-us.com/product-ms75e-25ss/",
     "photo": "catalog/maruyama-ms75e-25ss.webp",
     "manufacturerName": "MS75E-25SS",
     "best": true

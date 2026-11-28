@@ -239,24 +239,6 @@
     "best": true
   },
   {
-    "id": "stihl-al-1-charger",
-    "make": "STIHL",
-    "model": "AL 1 Standard Charger",
-    "cat": "battery",
-    "tagline": "Battery charger · 0.025 kW charging",
-    "info": "https://www.stihlusa.com/en/ap/al-1-standard-charger-1027317",
-    "photo": "catalog/stihl-al-1-charger.webp",
-    "manufacturerName": "AL 1 Standard Charger",
-    "powerKw": 0.025,
-    "powerKind": "charging",
-    "powerSource": "https://www.stihlusa.com/en/ap/al-1-standard-charger-1027317",
-    "powerAudit": {
-      "checkedOn": "2026-10-03",
-      "source": "https://www.stihlusa.com/en/ap/al-1-standard-charger-1027317",
-      "note": "Charger output verified in watts and converted to kW; labeled charging."
-    }
-  },
-  {
     "id": "stihl-al-5-2-charger",
     "make": "STIHL",
     "model": "AL 5-2 Hi-Speed Charger",
@@ -3097,7 +3079,7 @@
     "model": "RMA 756 V",
     "cat": "mower",
     "tagline": "Commercial battery lawn mower · 21\" cut · AP System",
-    "info": "https://www.stihlusa.com/en/p/lawn-mowers-rma-756-battery-powered-lawn-mower-1027862",
+    "info": "https://www.stihlusa.com/en/p/lawn-mowers-rma-756-battery-powered-lawn-mower-1027657",
     "photo": "catalog/stihl-rma-756-v.webp",
     "manufacturerName": "RMA 756 V"
   },
@@ -3682,16 +3664,6 @@
     "info": "https://www.stihlusa.com/en/p/pressure-washers-rca-20-battery-powered-pressure-washer-1027615",
     "photo": "catalog/stihl-rca-20.webp",
     "manufacturerName": "RCA 20"
-  },
-  {
-    "id": "stihl-rca-50",
-    "make": "STIHL",
-    "model": "RCA 50",
-    "cat": "pressure",
-    "tagline": "Battery pressure washer · 1,450 psi",
-    "info": "https://www.stihlusa.com/en/p/pressure-washers-rca-50-battery-powered-pressure-washer-1049013",
-    "photo": "catalog/stihl-rca-50.webp",
-    "manufacturerName": "RCA 50"
   },
   {
     "id": "stihl-rea-60-plus",
